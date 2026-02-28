@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>APV - Westkust Roleplay</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0e0e0e;
+    color: #fff;
+}
+
+header {
+    background: linear-gradient(135deg, #0d47a1, #1976d2);
+    padding: 40px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 40px;
+}
+
+header p {
+    margin-top: 10px;
+    opacity: 0.8;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.accordion {
+    background: #151515;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+    border: 1px solid #222;
+}
+
+.accordion-header {
+    padding: 18px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 18px;
+    background: #1c1c1c;
+    transition: 0.3s;
+}
+
+.accordion-header:hover {
+    background: #222;
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    background: #141414;
+    padding: 0 20px;
+}
+
+.accordion-content p,
+.accordion-content ul {
+    margin: 15px 0;
+}
+
+.accordion-content ul {
+    padding-left: 20px;
+}
+
+.active .accordion-content {
+    max-height: 500px;
+    padding-bottom: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #777;
+    margin-top: 50px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>APV - Westkust Roleplay</h1>
+    <p>Algemene Plaatselijke Verordening</p>
+</header>
+
+<div class="container">
+
+<div class="accordion">
+    <div class="accordion-header">Sanctie Categorieën</div>
+    <div class="accordion-content">
+        <ul>
+            <li><strong>Categorie 1:</strong> Mondelinge waarschuwing</li>
+            <li><strong>Categorie 2:</strong> Officiële waarschuwing + taakstraf</li>
+            <li><strong>Categorie 3:</strong> Tijdelijke ban (1-7 dagen)</li>
+            <li><strong>Categorie 4:</strong> Lange ban (7-30 dagen)</li>
+            <li><strong>Categorie 5:</strong> Permanente ban</li>
+        </ul>
+        <p>Staff behoudt het recht om af te wijken waar nodig.</p>
+    </div>
+</div>
+
+<div class="accordion">
+    <div class="accordion-header">Artikel 1 - Cheats & Exploits</div>
+    <div class="accordion-content">
+        <p>Het gebruik van cheats, hacks of exploit abuse is streng verboden.</p>
+        <ul>
+            <li>Aimbots / Wallhacks</li>
+            <li>Glitch abuse</li>
+            <li>Ongeautoriseerde software</li>
+        </ul>
+        <p><strong>Straf:</strong> Categorie 5</p>
+    </div>
+</div>
+
+<div class="accordion">
+    <div class="accordion-header">Artikel 2 - Roleplay Gedrag</div>
+    <div class="accordion-content">
+        <ul>
+            <li>Geen FailRP</li>
+            <li>Geen Powergaming</li>
+            <li>Geen Combatlogging</li>
+            <li>No Value of Life (NVOL) verboden</li>
+        </ul>
+        <p><strong>Straf:</strong> Categorie 2 t/m 4</p>
+    </div>
+</div>
+
+<div class="accordion">
+    <div class="accordion-header">Artikel 3 - Metagaming</div>
+    <div class="accordion-content">
+        <p>Het gebruiken van externe informatie in-game is verboden.</p>
+        <p><strong>Straf:</strong> Categorie 3</p>
+    </div>
+</div>
+
+<div class="accordion">
+    <div class="accordion-header">Artikel 4 - RDM & VDM</div>
+    <div class="accordion-content">
+        <p>RDM en VDM zonder geldige RP-reden zijn niet toegestaan.</p>
+        <p><strong>Straf:</strong> Categorie 3 t/m 5</p>
+    </div>
+</div>
+
+<div class="accordion">
+    <div class="accordion-header">Artikel 5 - Gedrag & Communicatie</div>
+    <div class="accordion-content">
+        <ul>
+            <li>Werkende microfoon verplicht</li>
+            <li>Geen earrape of soundboards</li>
+            <li>Respectvol gedrag tegenover spelers en staff</li>
+        </ul>
+        <p><strong>Straf:</strong> Afhankelijk van situatie</p>
+    </div>
+</div>
+
+</div>
+
+<footer>
+© 2026 Westkust Roleplay - Alle rechten voorbehouden
+</footer>
+
+<script>
+const accordions = document.querySelectorAll(".accordion");
+
+accordions.forEach(acc => {
+    acc.querySelector(".accordion-header").addEventListener("click", () => {
+        acc.classList.toggle("active");
+    });
+});
+</script>
+
+</body>
+</html>
